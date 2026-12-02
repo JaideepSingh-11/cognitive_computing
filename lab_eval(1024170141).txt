@@ -1,0 +1,21 @@
+A= set(Event_A)
+B= set(Event_B)
+common= A.intersection(B)
+print("common students :",common)
+
+C= set(event_C)
+unique= A.union(B,C)
+print("unique students :",unique)
+
+Event_count= {
+"EventA":len(Event_A),"EventB":len(Event_B),"EventC":len(Event_C)}
+print(Event_count)
+
+import pandas as pd
+df=pd.dataframe({
+"EventName":Event_count.keys(),
+"RegistrationCount":Event_count.values()})
+print(df)
+
+highest= df[df[]"RegistrationCount"]==df[["RegistrationCount"].max()]
+print(highest)
